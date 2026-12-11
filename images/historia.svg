@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" width="640" height="200" role="img" aria-label="Ilustración: historia">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1f3a5f"/><stop offset="1" stop-color="#2a9d8f"/></linearGradient></defs>
+  <rect width="640" height="200" fill="url(#g)"/>
+  <circle cx="60" cy="30" r="70" fill="#fff" opacity="0.06"/>
+  <circle cx="600" cy="180" r="90" fill="#fff" opacity="0.06"/>
+  <line x1="170" y1="105" x2="470" y2="105" stroke="#fff" stroke-width="7" stroke-linecap="round"/><circle cx="210" cy="105" r="14" fill="#fff"/><circle cx="290" cy="105" r="14" fill="#e9a23b"/><circle cx="370" cy="105" r="14" fill="#fff"/><circle cx="450" cy="105" r="14" fill="#e9a23b"/><rect x="195" y="60" width="30" height="8" rx="4" fill="#fff"/><rect x="355" y="60" width="30" height="8" rx="4" fill="#fff"/><rect x="275" y="130" width="30" height="8" rx="4" fill="#fff"/><rect x="435" y="130" width="30" height="8" rx="4" fill="#fff"/>
+</svg>

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UI Kit - Sistema de Control de Rescate y Adopción UTM-Quito</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="seccion">
+    <div class="contenedor">
+      <h1>UI Kit — Design System</h1>
+      <p>Sistema de Control de Rescate y Adopción de la UTM-Quito</p>
+    </div>
+  </header>
+
+  <main class="contenedor">
+
+    <!-- 1. PALETA -->
+    <section class="seccion" aria-labelledby="t-paleta">
+      <h2 id="t-paleta">1. Paleta de colores</h2>
+      <div class="fila">
+        <span class="badge muestra muestra--primario">Primario</span>
+        <span class="badge muestra muestra--secundario">Secundario</span>
+        <span class="badge muestra muestra--exito">Éxito</span>
+        <span class="badge muestra muestra--error">Error</span>
+        <span class="badge muestra muestra--advertencia">Advertencia</span>
+      </div>
+    </section>
+
+    <!-- 2. BOTONES -->
+    <section class="seccion" aria-labelledby="t-botones">
+      <h2 id="t-botones">2. Botones</h2>
+      <p>Pasa el mouse o usa la tecla Tab para ver los estados :hover y :focus.</p>
+      <div class="fila fila--botones">
+        <button type="button" class="btn btn--primario">Registrar rescate</button>
+        <button type="button" class="btn btn--secundario">Ver detalles</button>
+        <button type="button" class="btn btn--peligro">Eliminar caso</button>
+        <button type="button" class="btn btn--primario" disabled>Deshabilitado</button>
+      </div>
+    </section>
+
+    <!-- 3. FORMULARIOS -->
+    <section class="seccion" aria-labelledby="t-form">
+      <h2 id="t-form">3. Formularios</h2>
+      <form class="grilla" onsubmit="return false;">
+        <div class="campo">
+          <label class="campo__etiqueta" for="nombre">Nombre del animal</label>
+          <input class="campo__control" type="text" id="nombre" placeholder="Ej. Firulais">
+        </div>
+        <div class="campo">
+          <label class="campo__etiqueta" for="especie">Especie</label>
+          <select class="campo__control" id="especie">
+            <option value="">Seleccione…</option>
+            <option>Perro</option>
+            <option>Gato</option>
+            <option>Fauna silvestre</option>
+          </select>
+        </div>
+        <div class="campo">
+          <label class="campo__etiqueta" for="urgencia">Urgencia</label>
+          <select class="campo__control" id="urgencia">
+            <option>Alta</option>
+            <option>Media</option>
+            <option>Baja</option>
+          </select>
+        </div>
+        <div class="campo">
+          <label class="campo__etiqueta" for="telefono">Teléfono de contacto</label>
+          <input class="campo__control" type="tel" id="telefono" value="09912"
+                 aria-invalid="true" aria-describedby="telefono-error">
+          <span class="campo__ayuda campo__ayuda--error" id="telefono-error">Ingrese un número de 10 dígitos.</span>
+        </div>
+      </form>
+    </section>
+
+    <!-- 4. TARJETAS -->
+    <section class="seccion" aria-labelledby="t-tarjetas">
+      <h2 id="t-tarjetas">4. Tarjetas</h2>
+      <div class="grilla">
+
+        <article class="tarjeta">
+          <div class="tarjeta__cuerpo">
+            <h3 class="tarjeta__titulo">Rocky</h3>
+            <p class="tarjeta__dato">Especie: Perro · 3 años</p>
+            <p class="tarjeta__dato">Ingreso: 02/12/2026</p>
+            <p><span class="badge badge--alta">Alta</span> <span class="badge badge--tratamiento">En tratamiento</span></p>
+          </div>
+          <div class="tarjeta__pie">
+            <button type="button" class="btn btn--primario btn--pequeno">Ver expediente</button>
+            <button type="button" class="btn btn--secundario btn--pequeno">Asignar</button>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="tarjeta__cuerpo">
+            <h3 class="tarjeta__titulo">Luna</h3>
+            <p class="tarjeta__dato">Especie: Gato · 1 año</p>
+            <p class="tarjeta__dato">Ingreso: 28/11/2026</p>
+            <p><span class="badge badge--baja">Baja</span> <span class="badge badge--adopcion">Adopción</span></p>
+          </div>
+          <div class="tarjeta__pie">
+            <button type="button" class="btn btn--primario btn--pequeno">Ver expediente</button>
+            <button type="button" class="btn btn--secundario btn--pequeno">Asignar</button>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="tarjeta__cuerpo">
+            <h3 class="tarjeta__titulo">Halcón #14</h3>
+            <p class="tarjeta__dato">Especie: Fauna silvestre</p>
+            <p class="tarjeta__dato">Ingreso: 06/12/2026</p>
+            <p><span class="badge badge--media">Media</span> <span class="badge badge--rescatado">Rescatado</span></p>
+          </div>
+          <div class="tarjeta__pie">
+            <button type="button" class="btn btn--primario btn--pequeno">Ver expediente</button>
+            <button type="button" class="btn btn--secundario btn--pequeno">Asignar</button>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 5. BADGES -->
+    <section class="seccion" aria-labelledby="t-badges">
+      <h2 id="t-badges">5. Badges (urgencia y estado)</h2>
+      <h3>Urgencia del caso</h3>
+      <div class="fila">
+        <span class="badge badge--alta">Alta</span>
+        <span class="badge badge--media">Media</span>
+        <span class="badge badge--baja">Baja</span>
+      </div>
+      <h3>Estado del caso</h3>
+      <div class="fila">
+        <span class="badge badge--rescatado">Rescatado</span>
+        <span class="badge badge--tratamiento">En tratamiento</span>
+        <span class="badge badge--adopcion">Adopción</span>
+      </div>
+    </section>
+
+    <!-- 6. ALERTAS -->
+    <section class="seccion" aria-labelledby="t-alertas">
+      <h2 id="t-alertas">6. Alertas</h2>
+      <div class="alerta alerta--exito" role="status">Rescate registrado correctamente.</div>
+      <div class="alerta alerta--advertencia" role="status">El caso lleva 48 horas sin veterinario asignado.</div>
+      <div class="alerta alerta--error" role="alert">No se pudo guardar el reporte. Intente de nuevo.</div>
+    </section>
+
+  </main>
+
+  <footer class="contenedor">
+    <p><small>UI Kit v1.0 · Desarrollo de Sistemas Informáticos · UTM</small></p>
+  </footer>
+
+</body>
+</html>
