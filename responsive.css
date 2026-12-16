@@ -1,0 +1,68 @@
+/* responsive.css - Actividad 6: layout y diseño adaptable.
+   Se carga DESPUÉS del UI Kit (ui-kit/style.css). */
+
+* { box-sizing: border-box; }
+img { max-width: 100%; height: auto; }
+
+.container { max-width: 1100px; margin: 0 auto; padding: 1rem; }
+
+/* Navegación - Flexbox */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+}
+.nav-links {
+  display: flex;
+  gap: 1rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Dashboard - Grid */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+.dashboard-grid > * { min-width: 0; }   /* evita que la tabla ensanche la cuadrícula */
+.card-wide { grid-column: 1 / -1; }
+.footer { padding: 1rem; text-align: center; }
+.card .btn { margin-top: .75rem; }
+.stat-number { font-size: 2rem; font-weight: 700; margin: 0; }
+
+/* Formulario - Grid de 2 columnas */
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+.form-full { grid-column: 1 / -1; }
+.form-group { display: flex; flex-direction: column; gap: .35rem; }
+.form-input { width: 100%; }
+.form-actions { display: flex; gap: .75rem; margin-top: 1rem; }
+
+/* Filtros - Flexbox */
+.filters { display: flex; gap: .75rem; margin-bottom: 1rem; }
+.filters .form-input { flex: 1; }
+
+/* Tablas: el desplazamiento ocurre dentro del contenedor */
+.table-wrapper { overflow-x: auto; }
+.table { width: 100%; }
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .dashboard-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* Móvil */
+@media (max-width: 767px) {
+  .navbar { flex-direction: column; align-items: flex-start; gap: .75rem; }
+  .nav-links { flex-direction: column; width: 100%; gap: .5rem; }
+  .dashboard-grid { grid-template-columns: 1fr; }
+  .form-grid { grid-template-columns: 1fr; }
+  .form-actions, .filters { flex-direction: column; }
+  form, .card, input, select, textarea, .btn { width: 100%; }
+}

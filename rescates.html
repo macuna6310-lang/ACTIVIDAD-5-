@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rescates | Sistema de Control de Rescate y Adopción de la UTM-Quito</title>
+  <link rel="stylesheet" href="ui-kit/style.css">
+  <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a class="logo" href="index.html">Rescate y Adopción UTM-Quito</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Dashboard</a></li>
+      <li><a href="reportar.html">Reportar</a></li>
+      <li><a href="rescates.html" aria-current="page">Rescates</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <h1>Rescates</h1>
+    <p class="subtitle">Listado de animales ingresados y su estado actual.</p>
+
+    <section class="card">
+      <div class="filters">
+        <input class="form-input" type="search" placeholder="Buscar por animal o código" aria-label="Buscar">
+        <select class="form-input" aria-label="Filtrar por estado">
+          <option>Todos los estados</option>
+          <option>Rescatado</option>
+          <option>En Tratamiento</option>
+          <option>Adopción</option>
+        </select>
+        <button class="btn btn-primary" type="button">Filtrar</button>
+      </div>
+      <div class="table-wrapper">
+        <table class="table">
+          <thead>
+            <tr><th>Código</th><th>Animal</th><th>Especie</th><th>Ingreso</th><th>Estado</th><th>Responsable</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>R-0241</td><td>Luna</td><td>Perro</td><td>10/12/2026</td><td>En Tratamiento</td><td>Dra. Paredes</td></tr>
+            <tr><td>R-0242</td><td>Michi</td><td>Gato</td><td>11/12/2026</td><td>Rescatado</td><td>Carlos Vera</td></tr>
+            <tr><td>R-0243</td><td>Rocky</td><td>Perro</td><td>11/12/2026</td><td>Adopción</td><td>Ana Mora</td></tr>
+            <tr><td>R-0244</td><td>Cuy silvestre</td><td>Fauna silvestre</td><td>12/12/2026</td><td>En Tratamiento</td><td>Dr. Salazar</td></tr>
+            <tr><td>R-0245</td><td>Nala</td><td>Gato</td><td>14/12/2026</td><td>Rescatado</td><td>Lucía Andrade</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Sistema de Control de Rescate y Adopción de la UTM-Quito</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reportar un rescate | Sistema de Control de Rescate y Adopción de la UTM-Quito</title>
+  <link rel="stylesheet" href="ui-kit/style.css">
+  <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a class="logo" href="index.html">Rescate y Adopción UTM-Quito</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Dashboard</a></li>
+      <li><a href="reportar.html" aria-current="page">Reportar</a></li>
+      <li><a href="rescates.html">Rescates</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <h1>Reportar un rescate</h1>
+    <p class="subtitle">Completa el formulario para registrar el ingreso de un animal.</p>
+
+    <form class="card" action="#" method="post">
+      <div class="form-grid">
+        <div class="form-group">
+          <label class="form-label" for="reportante">Nombre del reportante</label>
+          <input class="form-input" type="text" id="reportante" name="reportante" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="telefono">Teléfono de contacto</label>
+          <input class="form-input" type="tel" id="telefono" name="telefono" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="especie">Especie</label>
+          <select class="form-input" id="especie" name="especie">
+            <option>Perro</option>
+            <option>Gato</option>
+            <option>Fauna silvestre</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="estado">Estado inicial</label>
+          <select class="form-input" id="estado" name="estado">
+            <option>Rescatado</option>
+            <option>En Tratamiento</option>
+            <option>Adopción</option>
+          </select>
+        </div>
+        <div class="form-group form-full">
+          <label class="form-label" for="ubicacion">Ubicación del rescate</label>
+          <input class="form-input" type="text" id="ubicacion" name="ubicacion" required>
+        </div>
+        <div class="form-group form-full">
+          <label class="form-label" for="descripcion">Descripción del caso</label>
+          <textarea class="form-input" id="descripcion" name="descripcion" rows="4"></textarea>
+        </div>
+      </div>
+      <div class="form-actions">
+        <button class="btn btn-primary" type="submit">Enviar reporte</button>
+        <button class="btn btn-secondary" type="reset">Limpiar</button>
+      </div>
+    </form>
+  </main>
+
+  <footer class="footer">
+    <p>Sistema de Control de Rescate y Adopción de la UTM-Quito</p>
+  </footer>
+</body>
+</html>
