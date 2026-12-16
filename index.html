@@ -17,51 +17,67 @@
     </ul>
   </nav>
 
-  <main class="container">
+  <main class="contenedor">
     <h1>Dashboard</h1>
-    <p class="subtitle">Resumen de casos del refugio al 15/12/2026.</p>
+    <p class="subtitulo">Resumen de casos del refugio al 15/12/2026.</p>
 
     <section class="dashboard-grid">
-      <article class="card stat">
-        <h2>Casos activos</h2>
-        <p class="stat-number">24</p>
+      <article class="tarjeta">
+        <div class="tarjeta__cuerpo">
+          <h2 class="tarjeta__titulo">Casos activos</h2>
+          <p class="stat-number">24</p>
+        </div>
       </article>
-      <article class="card stat">
-        <h2>En tratamiento</h2>
-        <p class="stat-number">9</p>
+      <article class="tarjeta">
+        <div class="tarjeta__cuerpo">
+          <h2 class="tarjeta__titulo">En tratamiento</h2>
+          <p class="stat-number">9</p>
+        </div>
       </article>
-      <article class="card stat">
-        <h2>Listos para adopción</h2>
-        <p class="stat-number">7</p>
+      <article class="tarjeta">
+        <div class="tarjeta__cuerpo">
+          <h2 class="tarjeta__titulo">Listos para adopción</h2>
+          <p class="stat-number">7</p>
+        </div>
       </article>
-      <article class="card stat">
-        <h2>Voluntarios disponibles</h2>
-        <p class="stat-number">12</p>
+      <article class="tarjeta">
+        <div class="tarjeta__cuerpo">
+          <h2 class="tarjeta__titulo">Voluntarios disponibles</h2>
+          <p class="stat-number">12</p>
+        </div>
       </article>
-      <article class="card stat">
-        <h2>Veterinarios de turno</h2>
-        <p class="stat-number">3</p>
+      <article class="tarjeta">
+        <div class="tarjeta__cuerpo">
+          <h2 class="tarjeta__titulo">Veterinarios de turno</h2>
+          <p class="stat-number">3</p>
+        </div>
       </article>
-      <article class="card stat">
-        <h2>Adopciones del mes</h2>
-        <p class="stat-number">5</p>
+      <article class="tarjeta">
+        <div class="tarjeta__cuerpo">
+          <h2 class="tarjeta__titulo">Adopciones del mes</h2>
+          <p class="stat-number">5</p>
+        </div>
       </article>
 
-      <article class="card card-wide">
-        <h2>Últimos rescates</h2>
-        <div class="table-wrapper">
-          <table class="table">
-            <thead>
-              <tr><th>Código</th><th>Animal</th><th>Especie</th><th>Ingreso</th><th>Estado</th><th>Responsable</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>R-0241</td><td>Luna</td><td>Perro</td><td>10/12/2026</td><td>En Tratamiento</td><td>Dra. Paredes</td></tr>
-              <tr><td>R-0242</td><td>Michi</td><td>Gato</td><td>11/12/2026</td><td>Rescatado</td><td>Carlos Vera</td></tr>
-              <tr><td>R-0243</td><td>Rocky</td><td>Perro</td><td>11/12/2026</td><td>Adopción</td><td>Ana Mora</td></tr>
-            </tbody>
-          </table>
+      <article class="tarjeta tarjeta--ancha">
+        <div class="tarjeta__cuerpo">
+          <h2 class="tarjeta__titulo">Últimos rescates</h2>
+          <div class="table-wrapper">
+            <table class="tabla">
+              <thead>
+                <tr><th>Código</th><th>Animal</th><th>Especie</th><th>Ingreso</th><th>Estado</th><th>Responsable</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>R-0241</td><td>Luna</td><td>Perro</td><td>10/12/2026</td><td><span class="badge badge--tratamiento">En Tratamiento</span></td><td>Dra. Paredes</td></tr>
+                <tr><td>R-0242</td><td>Michi</td><td>Gato</td><td>11/12/2026</td><td><span class="badge badge--rescatado">Rescatado</span></td><td>Carlos Vera</td></tr>
+                <tr><td>R-0243</td><td>Rocky</td><td>Perro</td><td>11/12/2026</td><td><span class="badge badge--adopcion">Adopción</span></td><td>Ana Mora</td></tr>
+              </tbody>
+            </table>
+          </div>
         </div>
-        <a class="btn btn-secondary" href="rescates.html">Ver todos los rescates</a>
+        <div class="tarjeta__pie">
+          <a class="btn btn--secundario btn--pequeno" href="rescates.html">Ver todos los rescates</a>
+        </div>
       </article>
     </section>
   </main>

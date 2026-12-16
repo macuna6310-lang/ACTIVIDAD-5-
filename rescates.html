@@ -17,32 +17,32 @@
     </ul>
   </nav>
 
-  <main class="container">
+  <main class="contenedor">
     <h1>Rescates</h1>
-    <p class="subtitle">Listado de animales ingresados y su estado actual.</p>
+    <p class="subtitulo">Listado de animales ingresados y su estado actual.</p>
 
-    <section class="card">
+    <section class="seccion">
       <div class="filters">
-        <input class="form-input" type="search" placeholder="Buscar por animal o código" aria-label="Buscar">
-        <select class="form-input" aria-label="Filtrar por estado">
+        <input class="campo__control" type="search" placeholder="Buscar por animal o código" aria-label="Buscar">
+        <select class="campo__control" aria-label="Filtrar por estado">
           <option>Todos los estados</option>
           <option>Rescatado</option>
           <option>En Tratamiento</option>
           <option>Adopción</option>
         </select>
-        <button class="btn btn-primary" type="button">Filtrar</button>
+        <button class="btn btn--primario" type="button">Filtrar</button>
       </div>
       <div class="table-wrapper">
-        <table class="table">
+        <table class="tabla">
           <thead>
             <tr><th>Código</th><th>Animal</th><th>Especie</th><th>Ingreso</th><th>Estado</th><th>Responsable</th></tr>
           </thead>
           <tbody>
-            <tr><td>R-0241</td><td>Luna</td><td>Perro</td><td>10/12/2026</td><td>En Tratamiento</td><td>Dra. Paredes</td></tr>
-            <tr><td>R-0242</td><td>Michi</td><td>Gato</td><td>11/12/2026</td><td>Rescatado</td><td>Carlos Vera</td></tr>
-            <tr><td>R-0243</td><td>Rocky</td><td>Perro</td><td>11/12/2026</td><td>Adopción</td><td>Ana Mora</td></tr>
-            <tr><td>R-0244</td><td>Cuy silvestre</td><td>Fauna silvestre</td><td>12/12/2026</td><td>En Tratamiento</td><td>Dr. Salazar</td></tr>
-            <tr><td>R-0245</td><td>Nala</td><td>Gato</td><td>14/12/2026</td><td>Rescatado</td><td>Lucía Andrade</td></tr>
+            <tr><td>R-0241</td><td>Luna</td><td>Perro</td><td>10/12/2026</td><td><span class="badge badge--tratamiento">En Tratamiento</span></td><td>Dra. Paredes</td></tr>
+            <tr><td>R-0242</td><td>Michi</td><td>Gato</td><td>11/12/2026</td><td><span class="badge badge--rescatado">Rescatado</span></td><td>Carlos Vera</td></tr>
+            <tr><td>R-0243</td><td>Rocky</td><td>Perro</td><td>11/12/2026</td><td><span class="badge badge--adopcion">Adopción</span></td><td>Ana Mora</td></tr>
+            <tr><td>R-0244</td><td>Cuy silvestre</td><td>Fauna silvestre</td><td>12/12/2026</td><td><span class="badge badge--tratamiento">En Tratamiento</span></td><td>Dr. Salazar</td></tr>
+            <tr><td>R-0245</td><td>Nala</td><td>Gato</td><td>14/12/2026</td><td><span class="badge badge--rescatado">Rescatado</span></td><td>Lucía Andrade</td></tr>
           </tbody>
         </table>
       </div>
