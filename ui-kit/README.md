@@ -24,3 +24,5 @@ Enlaza la hoja de estilos en el `<head>`:
 ## Accesibilidad y responsive
 - Cada campo tiene su `<label>` y los estados de foco son visibles con teclado.
 - Breakpoint en 768 px: botones y pie de tarjetas pasan a columna.
+## Actividad 5
+UI Kit (Design System) desarrollado por Marlon Acuña.
